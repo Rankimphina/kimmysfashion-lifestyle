@@ -20,5 +20,7 @@ A fashion and lifestyle website showcasing affordable, stylish products.
 - HTML
 - Tailwind CSS
 
+## Demo Live
+https://kimmysfashion-lifestyle.vercel.app/
 ---
-© 2023 Kimmy's Fashion & Lifestyle. All rights reserved.
+© 2021 Kimmy's Fashion & Lifestyle. All rights reserved.
