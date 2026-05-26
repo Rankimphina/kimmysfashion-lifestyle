@@ -1,0 +1,24 @@
+# Kimmy's Fashion & Lifestyle
+
+A fashion and lifestyle website showcasing affordable, stylish products.
+
+## Features
+- Home section with hero banner
+- About section with customer testimonials
+- Products showcase
+- Shop via WhatsApp and Instagram
+
+## How to Use
+1. Open `index.html` in your browser
+2. Click **Shop Now** to contact us on WhatsApp or Instagram
+
+## Contact
+- WhatsApp: [Chat with us](https://wa.me/07038732183)
+- Instagram: [@kimmysworld](https://instagram.com/kimmysworld)
+
+## Tech Used
+- HTML
+- Tailwind CSS
+
+---
+© 2023 Kimmy's Fashion & Lifestyle. All rights reserved.

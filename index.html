@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" style="overflow-x: visible;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimmy's Fashion&Lifestyle</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+  .container { max-width: 100% !important; padding-left: 1rem; padding-right: 1rem; }
+</style>
+</head>
+<body class="bg-cover h-screen text-black overflow-x: clip" style="background-image: url('https://images.unsplash.com/photo-1562157873-818bc0726f68?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y2xvdGhpbmd8ZW58MHx8MHx8fDA%3D');">
+    <nav style="position: sticky; top: 0; z-index: 50;" class="bg-yellow-500 w-full">
+        <div class="flex items-center gap-3 justify-between container mx-auto w-full">
+             <a href="#home" class="text-white text-lg font-bold italic">Kimmy's Fashion<span class="text-black">&</span>Lifestyle</a>
+                <img src="assets/logo.jpg" class="inline-block w-10 h-10 rounded-full ml-2">
+            </a>
+            <div class="hidden md:flex space-x-4 text-sm font-medium tracking-wide uppercase">
+                <a href="#home" class="text-black hover:text-white px-3">Home</a>
+                <a href="#about" class="text-black hover:text-white px-3">About</a>
+                <a href="#products" class="text-black hover:text-white px-3">Products</a>
+                <a href="#shop" class="text-black hover:text-white px-3">Shop Now</a>
+            </div>
+            <button id="menuBtn" class="md:hidden text-black focus:outline-none">
+                <svg id="iconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                <svg id="iconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden mt-2 flex flex-col gap-2 text-sm font-medium tracking-wide uppercase px-4 pb-2">
+            <a href="#home" class="text-black hover:text-white py-1" onclick="closeMenu()">Home</a>
+            <a href="#about" class="text-black hover:text-white py-1" onclick="closeMenu()">About</a>
+            <a href="#products" class="text-black hover:text-white py-1" onclick="closeMenu()">Products</a>
+            <a href="#shop" class="text-black hover:text-white py-1" onclick="closeMenu()">Shop Now</a>
+        </div>
+    </nav>
+
+    
+     <section id="home" class="pt-20 pb-28 px-4 text-center max-w-full">
+        <p class="text-xs tracking-widest uppercase text-white mt-10 text-center">
+      ✦ style that speaks before you do ✦
+    </p>
+
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 text-center"><span class="font-serif">Curared Elegance</span><br><span class="text-3xl sm:text-4xl md:text-5xl text-yellow-500 italic">Effortless Style!</span></h1>
+        <br>
+        <p class="text-white text-lg text-center max-w-md mx-auto mt-6 text-base leading-relaxed">Experience the perfect blend of style and affordability with our curated collection of fashion and lifestyle essentials.With <span class="text-yellow-500 text-lg">Kimmy's Fashion&Lifestyle</span>, you can express your unique personality without breaking the bank.</p>
+        <a href="#shop"
+        class="inline-block mt-10 bg-yellow-500 text-black text-sm font-medium tracking-wide uppercase px-10 py-4 rounded-full hover:opacity-90 hover:-translate-y-0.5 transition-all">
+      Shop Luxury on a Budget
+    </a>
+    </section>
+
+    <section id="about" class="container mx-auto mt-10 text-center px-4">
+        <p class="text-xs tracking-widest uppercase mb-2 text-yellow-500">✦ Behind the Brand</p>
+        <p class="text-white text-lg text-center max-w-md mx-auto mt-6 text-base leading-relaxed">Welcome to Kimmy's Fashion&Lifestyle, where style meets confidence and elegance. We specialize in trendy fashion pieces,stylish footwears and lifestyle essentials designed to help you look and feel best.</p>
+        <p class="text-black text-lg text-center max-w-md mx-auto mt-6 text-base leading-relaxed">At Kimmy's Fashion&Lifestyle,we believe fashion is more than clothing - it is a form of self-expression and confidence.Our goal is to provide quality , affordable and classy pieces that fits every lifestyle.</p>
+      <section class="container mx-auto mt-10 px-4">
+        <h2 class="text-2xl font-bold mb-4">What People Say About Us</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="bg-gray-950 rounded-lg shadow-md p-4 mb-4">
+            <p class="text-gray-300">"I received my order and the shoes are top-notch,the quality and packaging is exceptional. You've gotten yourself a loyal customer,henceforth you will be my shoe vendor for both male and female customers."</p>
+            <p class="text-white mt-2">-Panmwa, Customer</p>
+        </div>
+        <div class="bg-yellow-700 rounded-lg shadow-md p-4 mb-4">
+            <p class="text-black">"This store has quikly become my go-to place for fashion essentials. Their clothes and shoes are impressive,with exceptional quality and attention to detail. Shopping at Kimmy's Fashion&Lifestyle is always a smooth and enjoyable experience with amazing products,reliable service,and unbeatable style,this store never disappoints."</p>
+            <p class="text-white mt-2">- Nafui, Customer</p>
+        </div>
+        <div class="bg-gray-950 rounded-lg shadow-md p-4 mb-4">
+            <p class="text-gray-300">"Kimmy's fashion&lifestyle is an absolute treasure trove for anyone looking to elevate their wardrobe. The collection perfectly balances contemporary trends with effortless wearability. Every pieces feels curated with an eye for detail,quality fabric and styles that actually flatter. If you want to turn heads without trying too hard,this is your new go-to fashion destination!"</p>
+            <p class="text-white mt-2">- Cross, Customer</p>
+        </div>
+        <div class="bg-yellow-700 rounded-lg shadow-md p-4 mb-4"> 
+            <p class="text-black">"I don't have any complaints about Kimmy's Fashion&Lifestyle. The products are great and the service is excellent with fair pricing,i highly recommend this store."</p>
+            <p class="text-white mt-2">- Japari, Customer</p>
+        </div>
+         <div class="bg-gray-950 rounded-lg shadow-md p-4 mb-4"> 
+            <p class="text-gray-300">"I think i have found the perfect place for all my fashion needs. Kimmy's Fashion&Lifestyle has exceeded my expectations in every way,excellent service delivery,on time delivery and items exactly as seen!"</p>
+            <p class="text-white mt-2">- Suzan, Customer</p>
+         </div>  
+            <div class="bg-yellow-700 rounded-lg shadow-md p-4 mb-4"> 
+                <p class="text-black">"I am very satisfied with the quality and service at Kimmy's Fashion&Lifestyle. It's a great place to find unique fashion pieces that make a statement!"</p>
+                <p class="text-white mt-2">- Phina, Customer</p>
+            </div>   
+    </div>
+
+       </section>
+    </section>
+
+    <section id="products" class="container mx-auto mt-10 items-center text-center px-4 py-12 max-w-full">
+        <h2 class="text-2xl font-bold mb-4 text-yellow-500">Discover Our Signature Pieces</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="bg-black rounded-lg shadow-md p-4 border border-yellow-500">
+                <img src="assets/clothes.jpg" alt="Signature Piece 1" class="w-full h-48 object-cover rounded-t-lg">
+                <h3 class="text-xl text-yellow-500 font-bold mt-4"> Signature Clothing</h3>
+                <p class="text-white mt-2">Timeless styles designed for everyone, combining comfort, confidence and elegance.</p>
+            </div>
+            <div class="bg-black rounded-lg shadow-md p-4 border border-yellow-500">
+                <img src="assets/heel.jpg" alt="Signature Piece 2" class="w-full h-48 object-cover rounded-t-lg">
+                <h3 class="text-xl text-yellow-500 font-bold mt-4">Statement Heels</h3>
+                <p class="text-white mt-2">Elegant and comfortable heels crafted to elevate your look with sophistication and effortless glamour.</p>
+            </div>
+            <div class="bg-black rounded-lg shadow-md p-4 border border-yellow-500">
+                <img src="assets/shoes.jpg" alt="Signature Piece 3" class="w-full h-48 object-cover rounded-t-lg">
+                <h3 class="text-xl text-yellow-500 font-bold mt-4">Refined Shoes</h3>
+                <p class="text-white mt-2">Refined covered shoes and versatile canvas sneakers designed for comfort, confidence, and effortless everyday style.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="shop" class="container w-full mx-auto mt-10 px-4 pb-10 text-center">
+         <p class="text-xs tracking-widest uppercase mb-2 text-yellow-500">✦ Shop Now</p>
+        <p class="text-white text-lg text-center max-w-md mx-auto mt-6 mb-6 text-base leading-relaxed">Discover luxury-inspired fashion and lifestyle pieces curated to elevate your style without exceeding your budget.Find your next favorite  piece from our latest collection!</p>
+        <a href="https://wa.me/07038732183" class="bg-gray-900 text-white px-4 py-2 mt-6 rounded-full hover:bg-gray-500" target="_blank">Whatsapp</a>
+        <a href="https://instagram.com/kimmysfashionand_lifestyle" class="bg-yellow-500 text-black px-4 py-2 mt-6 rounded-full hover:bg-yellow-900 ml-4" target="_blank">Instagram</a>
+    </section>
+
+    <section footer class=" w-full bg-gray-800 text-white p-4 mt-10">
+        <div class="container w-full mx-auto text-center">
+            <img src="assets/logo.jpg" class="inline-block w-10 h-10 rounded-full mb-2">
+            <p>&copy; 2023 Kimmy's World. All rights reserved.</p>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
