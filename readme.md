@@ -19,6 +19,7 @@ A fashion and lifestyle website showcasing affordable, stylish products.
 ## Tech Used
 - HTML
 - Tailwind CSS
+- Vanilla JavaScript
 
 ## Demo Live
 https://kimmysfashion-lifestyle.vercel.app/
