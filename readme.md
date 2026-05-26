@@ -13,12 +13,13 @@ A fashion and lifestyle website showcasing affordable, stylish products.
 2. Click **Shop Now** to contact us on WhatsApp or Instagram
 
 ## Contact
-- WhatsApp: [Chat with us](https://wa.me/07038732183)
+- WhatsApp: [Chat with us](https://wa.me/2347038732183)
 - Instagram: [@kimmysworld](https://instagram.com/kimmysworld)
 
 ## Tech Used
 - HTML
 - Tailwind CSS
+- Vanilla JavaScript
 
 ## Demo Live
 https://kimmysfashion-lifestyle.vercel.app/
